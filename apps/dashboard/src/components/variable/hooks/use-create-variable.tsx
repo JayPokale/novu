@@ -94,7 +94,7 @@ export const useCreateVariable = () => {
    * a dynamic schema (previewData.schema) including these keys; the UI reads it via useDynamicPreviewSchema
    * and merges it with payloadSchema in useParseVariables to generate the list of variables available in the editor
    *
-   * TODO: we should think about how to simplify the entire variable + schema (preview + peristed) logic
+   * TODO: we should think about how to simplify the entire variable + schema (preview + persisted) logic
    */
   const stepEditor = useContext(StepEditorContext);
   const editorValue = stepEditor?.editorValue;
